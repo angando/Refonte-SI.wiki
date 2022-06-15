@@ -55,4 +55,4 @@ Pour préparer votre HomeLab:
 * Cours 3 : Veeam - Apprendre à sauvegarder un infrastructure
 
 La formation durera trois voire 7 mois selon les profils des apprenants.
-**Les apprenants auront aussi la possibilité de concevoir leur LOT !**
+<br>**Les apprenants auront aussi la possibilité de concevoir leur LOT !**
