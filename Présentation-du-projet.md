@@ -1,4 +1,4 @@
-Dans le but de former des futurs administrateurs Système et réseau, nous avons lancé un projet baptisé "**[Héritage](https://teachmemore.fr/parcours-pro/)**". Le but de ce parcours est de faire monter en compétences un apprenant sur les technologies suivantes:
+<p>Dans le but de former des futurs administrateurs Système et réseau, nous avons lancé un projet baptisé "**[Héritage](https://teachmemore.fr/parcours-pro/)**". Le but de ce parcours est de faire monter en compétences un apprenant sur les technologies suivantes:</p>
 
 Pour préparer votre HomeLab:
 * Cours 1 : Comment Choisir Son Nouvel Ordinateur (optionnel)
@@ -56,3 +56,6 @@ Pour préparer votre HomeLab:
 
 La formation durera trois voire 7 mois selon les profils des apprenants.
 <br>**Les apprenants auront aussi la possibilité de concevoir leur LOT !**
+
+<p>Validation des LOTS:</p>
+<p>Pour valider les différents LOTS, l'apprenant devra mettre en pratique ses acquis et résolvant les problématique d'une entreprise qui cherche à moderniser son SI. Merci de passer à la page suivante pour découvrir le projet !</p>
