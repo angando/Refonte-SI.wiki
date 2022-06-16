@@ -1,4 +1,4 @@
-<p>Dans le but de former des futurs administrateurs Système et réseau, nous avons lancé un projet baptisé "[Héritage](https://teachmemore.fr/parcours-pro/)". Le but de ce parcours est de faire monter en compétences un apprenant sur les technologies suivantes:</p>
+<p>Dans le but de former des futurs administrateurs Système et réseau, nous avons lancé un projet baptisé [Héritage](https://teachmemore.fr/parcours-pro/). Le but de ce parcours est de faire monter en compétences un apprenant sur les technologies suivantes:</p>
 
 Pour préparer votre HomeLab:
 * Cours 1 : Comment Choisir Son Nouvel Ordinateur (optionnel)
