@@ -5,7 +5,6 @@ Constructions de maisons modulaires et écologiques en bois.
 Les maisons modulaires sont produites et assemblées entièrement par l’entreprise grâce à ses installations de production et à ces techniciens de montage qui assurent la réalisation du projet sur le site du client.
 La structure de chaque maison modulaire est un assemblage dit de « structure porteuse bois ». La qualité de chacun des modules d’assemblage est testée et vérifiée dans le respect des règles de l’art et des normes en vigueur. Toutes les maisons modulaires produites par l’entreprise Wood respectent la norme HQE (Haute Qualité Environnementale). Le Groupe a réalisé un chiffre d’affaire de 200 millions d’euros en 2021.</p>
 
-
 ## Implantation géographique
 
 L’entreprise comporte plusieurs sites et est répartie sur le territoire français.
@@ -13,7 +12,6 @@ L’entreprise comporte plusieurs sites et est répartie sur le territoire fran�
 ### a) Site de Lille
 <p align=justify>Le site de Lille est le siège social du Groupe et il est historiquement le premier site du groupe. Il comprend les locaux de bureau de la Direction du Groupe ainsi qu’un site de production et un entrepôt de stockage des matières premières et des produits finis en attente d’expédition.
 Le site de Lille s’est spécialisé dans l’activité « Particuliers du Groupe ». Il regroupe tous les services nécessaires à la production et au commerce de ces produits finis.</p>
-
 
 ### c) Site de production (Dax)
 <p align=justify>Paris a été ouvert en 2016 pour lancer les nouveaux produits phare du Groupe.
@@ -43,9 +41,9 @@ L’entreprise est organisée autour de deux directions métier, d’une directi
 * Direction Commerciale.
 
 ## Direction générale
-
 <p align=justify>La Direction Générale du Groupe supervise l’ensemble des services de l’entreprise
-et fournit un schéma directeur permettant le pilotage de l’entreprise. Elle délègue les actions à mener à l’ensemble des directions du Groupe. Composition de la Direction Générale :</p>
+et fournit un schéma directeur permettant le pilotage de l’entreprise. Elle délègue les actions à mener à l’ensemble des directions du Groupe. Composition de la Direction Générale :
+</p>
 
 * 1 PDG,
 * 1 Directeur Général,
@@ -53,7 +51,8 @@ et fournit un schéma directeur permettant le pilotage de l’entreprise. Elle d
 
 ## Direction RH, administrative et financière
 <p align=justify>La Direction RH, administrative et financière regroupe les différents services administratifs de l’entreprise : le Service Ressources Humaines, le Service Comptabilité, et le Service Informatique.
-Composition de la Direction :</p>
+Composition de la Direction :
+</p>
 
 * 1 Directeur Administratif et financier (Responsable de la Direction),
 * 3 Hôtesses d’accueil (une par site : Dax, Annecy, Lille).
@@ -69,27 +68,31 @@ Composition du Service Ressources Humaines :
 ### b) Service Comptabilité
 <p align=justify>Le Service Comptabilité gère les comptes de l’entreprise ainsi que les documents
 périodiques à remettre aux services d’État (impôts, TVA …).
-La comptabilité fournisseur traite les éléments comptables des achats passés aux fournisseurs (factures, bons de commande …). Elle est aidée, si besoin est, par le service achats de l’entreprise.</p>
+La comptabilité fournisseur traite les éléments comptables des achats passés aux fournisseurs (factures, bons de commande …). Elle est aidée, si besoin est, par le service achats de l’entreprise.
+</p>
 
 <p align=justify>
 La comptabilité client gère les éléments comptables fournis aux clients (factures clients, relances et traitement des impayés). Elle est aidée si besoin par la personne du service commercial attitrée au client.
-Composition du Service Comptabilité :</p>
-
+Composition du Service Comptabilité :
+</p>
 *  3 comptables,
 *  1 contrôleur de gestion.
 
 ### c) Service Juridique
-<p align=justify>Le Service Juridique gère les contrats avec les clients et les fournisseurs. Il est également en charge des brevets ainsi que des litiges de toute sorte. Composition du Service Juridique :</p>
+<p align=justify>Le Service Juridique gère les contrats avec les clients et les fournisseurs. Il est également en charge des brevets ainsi que des litiges de toute sorte. Composition du Service Juridique :
+</p>
 * 1 chargé de missions juridiques (contrats, litiges …).
 
 ### d) Service Administratif
 <p align=justify>Le Service Administratif gère les fournitures, l’intendance de l’entreprise, le parc de véhicules, les contrats d’assurances …
-Composition du Service Administratif :</p>
+Composition du Service Administratif :
+</p>
 * 1 chargé de missions administratives.
 
 ### e) Service Informatique
 <p align=justify>Le Service Informatique gère le support informatique de niveau 1, et les relations avec les prestataires.
-Composition du Service Informatique :</p>
+Composition du Service Informatique :
+</p>
 * 2 techniciens
 
 ## Direction de production
