@@ -57,5 +57,5 @@ Pour préparer votre HomeLab:
 La formation durera trois voire 7 mois selon les profils des apprenants.
 <br>**Les apprenants auront aussi la possibilité de concevoir leur LOT !**
 
-<p>**Validation des LOTS:**</p>
+
 <p>Pour valider les différents LOTS, l'apprenant devra mettre en pratique ses acquis et résolvant les problématiques d'une entreprise qui cherche à moderniser son SI. Merci de passer à la page suivante pour découvrir le projet !</p>
