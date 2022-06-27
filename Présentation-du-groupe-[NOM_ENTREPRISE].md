@@ -200,20 +200,20 @@ Composition du Service BU Particuliers :
 * 1 Assistant Commercial (Lille),
 * 10 Commerciaux (Lille).
 
-**b) BU Collectivité**
+### b) BU Collectivité
 Composition du Service BU Collectivité :
 * 1 Responsable Commercial (Dax),
 * 1 Assistant Commercial (Dax),
 * 5 Commerciaux (Dax).
 
-**c) BU Maisons modulaires**
+### c) BU Maisons modulaires**
 Composition du Service BU Maisons Modulaires :
 * 1 Responsable Commercial (Annecy),
 * 1 Assistant Commercial (Annecy),
 * 15 Commerciaux (Annecy).
 
-**d) Les magasins**
-Les magasins accueillent des clients particuliers.
+### d) Les magasins
+<p align=justify>Les magasins accueillent des clients particuliers.
 Chaque magasin est composé de 20 personnes (avec 5 postes informatiques mutualisés par magasin).
 Les magasins de Lille, de Dax, et d’Annecy sont contigus à l’entreprise.
-Les magasins de Brest et de Macon se situent dans des zones commerciales.
+Les magasins de Brest et de Macon se situent dans des zones commerciales.</p>
