@@ -165,6 +165,7 @@ Composition du Service R&D :
 **k) Service Achats**
 <p align=justify>Le Service Achats est en charge de tous les achats du Groupe, que ce soit des achats administratifs (voitures, locaux, papeterie, informatique …) ou des achats industriels (bois, machines-outils …).</p>
 Composition du Service Achats :
+</br>
 * 1 Responsable des achats,
 * 6 Acheteurs (Lille).
 
@@ -187,7 +188,7 @@ clients, et réalise les plans des produits à destination des services de produ
 
 <p align=justify>La Direction Commerciale s’articule autour de 4 entités : Trois regroupements métier (appelés BU pour Business Unit) et des magasins.
 Elle est composée de :</p>
-* 1 Directeur Commercial (Lille),
+*  1 Directeur Commercial (Lille),
 * 1 Assistante de direction (Lille).
 <p align=justify>
 Chacune des Business Unit est chargée de la commercialisation des produits
@@ -196,18 +197,21 @@ Les personnes travaillant pour les BU sont principalement des commerciaux altern
 
 ### a) BU Particuliers
 Composition du Service BU Particuliers :
+</br>
 * 1 Responsable Commercial (Lille),
 * 1 Assistant Commercial (Lille),
 * 10 Commerciaux (Lille).
 
 ### b) BU Collectivité
 Composition du Service BU Collectivité :
+</br>
 * 1 Responsable Commercial (Dax),
 * 1 Assistant Commercial (Dax),
 * 5 Commerciaux (Dax).
 
 ### c) BU Maisons modulaires**
 Composition du Service BU Maisons Modulaires :
+</br>
 * 1 Responsable Commercial (Annecy),
 * 1 Assistant Commercial (Annecy),
 * 15 Commerciaux (Annecy).
