@@ -240,11 +240,10 @@ Composition du Service BU Collectivité :
 
 ### c) BU Maisons modulaires**
 Composition du Service BU Maisons Modulaires :
-<p>
 * 1 Responsable Commercial (Annecy),
 * 1 Assistant Commercial (Annecy),
 * 15 Commerciaux (Annecy).
-</p>
+
 
 ### d) Les magasins
 <p align=justify>Les magasins accueillent des clients particuliers.
