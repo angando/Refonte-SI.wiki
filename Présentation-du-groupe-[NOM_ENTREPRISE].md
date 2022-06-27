@@ -35,38 +35,33 @@ En l’absence de site de production, ces deux magasins ont été implantés dan
 
 # Structure organisationnelle de l’entreprise:
 L’entreprise est organisée autour de deux directions métier, d’une direction administrative et d’une direction générale :
-<p>
 * Direction générale,
 * Direction RH, Administrative et Financière,
 * Direction de Production,
 * Direction Commerciale.
-</p>
 ## Direction générale
 <p align=justify>La Direction Générale du Groupe supervise l’ensemble des services de l’entreprise
 et fournit un schéma directeur permettant le pilotage de l’entreprise. Elle délègue les actions à mener à l’ensemble des directions du Groupe. Composition de la Direction Générale :
 </p>
-<p>
 * 1 PDG,
 * 1 Directeur Général,
-*</p> 2 assistantes.
+* 2 assistantes.
 
 ## Direction RH, administrative et financière
 <p align=justify>La Direction RH, administrative et financière regroupe les différents services administratifs de l’entreprise : le Service Ressources Humaines, le Service Comptabilité, et le Service Informatique.
 Composition de la Direction :
 </p>
-<p>
 * 1 Directeur Administratif et financier (Responsable de la Direction),
 * 3 Hôtesses d’accueil (une par site : Dax, Annecy, Lille).
-</p>
+
 ### a) Service Ressources Humaines
 Le Service Ressources Humaines gère les fiches de paie, les formations ainsi la gestion de carrière des différents salariés du Groupe.
 
 Composition du Service Ressources Humaines :
-<p>
 * 1 Responsable des ressources humaines,
 * 1 Assistante RH,
 * 1 Responsable formations.
-</p>
+
 
 ### b) Service Comptabilité
 <p align=justify>Le Service Comptabilité gère les comptes de l’entreprise ainsi que les documents
